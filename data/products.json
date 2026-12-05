@@ -997,5 +997,172 @@
       "assets/imgs/mla2105717099_3.jpg"
     ],
     "mp_link": ""
+  },
+  {
+    "id": "micro-mechas-para-pcb-electronica-0-60-1-5-mm-minitorno",
+    "sku": "EE-INSUMO-MECHAS",
+    "titulo": "Micro Mechas Para Pcb Electronica 0.60 - 1.5 Mm Minitorno",
+    "categoria": "Insumos",
+    "subcategoria": "Químicos y Limpieza",
+    "precio": 2128000,
+    "stock": 10,
+    "destacado": false,
+    "imagenes": [
+      "assets/imgs/mla2049689573_1.jpg",
+      "assets/imgs/mla2049689573_2.jpg",
+      "assets/imgs/mla2049689573_3.jpg"
+    ],
+    "descripcion_corta": "Micro Mechas Para Pcb Electronica 0.60 - 1.5 Mm Minitorno. Ideal para el mantenimiento de plaquetas y circuitos impresos. Envío a todo el país.",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>Micro Mechas Para Pcb Electronica 0.60 - 1.5 Mm Minitorno, pensado para el mantenimiento de plaquetas y circuitos impresos. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLA2049689573</li><li>Código ML: MLA2049689573</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>El mantenimiento de plaquetas y circuitos impresos</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>Micro según el detalle de la publicación</li></ul>",
+    "especificaciones": {
+      "Marca": "Genérico",
+      "Código ML": "MLA2049689573"
+    },
+    "meta": {
+      "ml_id": "MLA2049689573"
+    }
+  },
+  {
+    "id": "terminal-preaislado-a9-horquilla-3mm-rojo-0-25-1-5mm-x100",
+    "sku": "EE-ELEC-GENR",
+    "titulo": "Terminal Preaislado A9 Horquilla Ø 3mm Rojo 0.25-1.5mm X100",
+    "categoria": "Componentes Electrónicos",
+    "subcategoria": "General",
+    "precio": 2110000,
+    "stock": 10,
+    "destacado": false,
+    "imagenes": [
+      "assets/imgs/mla2121465321_1.jpg",
+      "assets/imgs/mla2121465321_2.jpg",
+      "assets/imgs/mla2121465321_3.jpg"
+    ],
+    "descripcion_corta": "Terminal Preaislado A9 Horquilla Ø 3mm Rojo 0.25-1.5mm X100. Ideal para proyectos de electrónica y reparaciones en general. Envío a todo el país.",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>Terminal Preaislado A9 Horquilla Ø 3mm Rojo 0.25-1.5mm X100, pensado para proyectos de electrónica y reparaciones en general. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLA2121465321</li><li>Código ML: MLA2121465321</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Proyectos de electrónica y reparaciones en general</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>Terminal según el detalle de la publicación</li></ul>",
+    "especificaciones": {
+      "Marca": "Genérico",
+      "Código ML": "MLA2121465321"
+    },
+    "meta": {
+      "ml_id": "MLA2121465321"
+    }
+  },
+  {
+    "id": "soporte-plaqueta-lupa-articulado-electronica-ct295",
+    "sku": "EE-HERRAMIENTA-LUPA",
+    "titulo": "Soporte Plaqueta  Lupa Articulado Electronica (ct295",
+    "categoria": "Herramientas",
+    "subcategoria": "Herramientas de Electrónica",
+    "precio": 2608000,
+    "stock": 10,
+    "destacado": false,
+    "imagenes": [
+      "assets/imgs/mla2081512945_1.jpg",
+      "assets/imgs/mla2081512945_2.jpg",
+      "assets/imgs/mla2081512945_3.jpg"
+    ],
+    "descripcion_corta": "Soporte Plaqueta  Lupa Articulado Electronica (ct295. Ideal para trabajos de mantenimiento y armado de redes. Envío a todo el país.",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>Soporte Plaqueta  Lupa Articulado Electronica (ct295, pensado para trabajos de mantenimiento y armado de redes. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLA2081512945</li><li>Código ML: MLA2081512945</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Trabajos de mantenimiento y armado de redes</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>Soporte según el detalle de la publicación</li></ul>",
+    "especificaciones": {
+      "Marca": "Genérico",
+      "Código ML": "MLA2081512945"
+    },
+    "meta": {
+      "ml_id": "MLA2081512945"
+    }
+  },
+  {
+    "id": "fuente-switching-power-met-lica-12v-1-25a-15w-ip20",
+    "sku": "EE-FUENTE-SMPS12V25A",
+    "titulo": "Fuente Switching Power Metálica 12v 1,25a 15w Ip20",
+    "categoria": "Componentes Electrónicos",
+    "subcategoria": "Fuentes de Alimentación",
+    "precio": 1280000,
+    "stock": 10,
+    "destacado": false,
+    "imagenes": [
+      "assets/imgs/mla2069730845_1.jpg",
+      "assets/imgs/mla2069730845_2.jpg",
+      "assets/imgs/mla2069730845_3.jpg"
+    ],
+    "descripcion_corta": "Fuente Switching Power Metálica 12v 1,25a 15w Ip20. Ideal para alimentar tiras LED, cámaras, cargadores y equipos que necesiten tensión regulada. Envío a todo e",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>Fuente Switching Power Metálica 12v 1,25a 15w Ip20, pensado para alimentar tiras LED, cámaras, cargadores y equipos que necesiten tensión regulada. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLA2069730845</li><li>Código ML: MLA2069730845</li><li>Ancho (mm): 4 cm</li><li>Alto (mm): 3 cm</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Alimentar tiras led, cámaras, cargadores y equipos que necesiten tensión regulada</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>Fuente según el detalle de la publicación</li></ul>",
+    "especificaciones": {
+      "Marca": "Genérico",
+      "Código ML": "MLA2069730845"
+    },
+    "meta": {
+      "ml_id": "MLA2069730845"
+    }
+  },
+  {
+    "id": "2-fuentes-switching-15v-2a-tipo-adaptador-conector-5-5x2-1mm",
+    "sku": "EE-FUENTE-SMPS15V2A",
+    "titulo": "2 Fuentes Switching 15v 2a Tipo Adaptador Conector 5.5x2.1mm",
+    "categoria": "Componentes Electrónicos",
+    "subcategoria": "Fuentes de Alimentación",
+    "precio": 13955000,
+    "stock": 10,
+    "destacado": false,
+    "imagenes": [
+      "assets/imgs/mla2127432836_1.jpg",
+      "assets/imgs/mla2127432836_2.jpg",
+      "assets/imgs/mla2127432836_3.jpg"
+    ],
+    "descripcion_corta": "2 Fuentes Switching 15v 2a Tipo Adaptador Conector 5.5x2.1mm. Ideal para alimentar tiras LED, cámaras, cargadores y equipos que necesiten tensión regulada. Enví",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>2 Fuentes Switching 15v 2a Tipo Adaptador Conector 5.5x2.1mm, pensado para alimentar tiras LED, cámaras, cargadores y equipos que necesiten tensión regulada. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLA2127432836</li><li>Código ML: MLA2127432836</li><li>Ancho (mm): 8 cm</li><li>Alto (mm): 16 cm</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Alimentar tiras led, cámaras, cargadores y equipos que necesiten tensión regulada</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>2 según el detalle de la publicación</li></ul>",
+    "especificaciones": {
+      "Marca": "Genérico",
+      "Código ML": "MLA2127432836"
+    },
+    "meta": {
+      "ml_id": "MLA2127432836"
+    }
+  },
+  {
+    "id": "regulador-switching-lm2576t-0-lm2576-o-lm-2576-t",
+    "sku": "EE-ELEC-GEN-17",
+    "titulo": "Regulador Switching Lm2576t 0 Lm2576 O Lm 2576 T",
+    "categoria": "Componentes Electrónicos",
+    "subcategoria": "General",
+    "precio": 480000,
+    "stock": 10,
+    "destacado": false,
+    "imagenes": [
+      "assets/imgs/mla2053401155_1.jpg",
+      "assets/imgs/mla2053401155_2.jpg"
+    ],
+    "descripcion_corta": "Regulador Switching Lm2576t 0 Lm2576 O Lm 2576 T. Ideal para proyectos de electrónica y reparaciones en general. Envío a todo el país.",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>Regulador Switching Lm2576t 0 Lm2576 O Lm 2576 T, pensado para proyectos de electrónica y reparaciones en general. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLA2053401155</li><li>Código ML: MLA2053401155</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Proyectos de electrónica y reparaciones en general</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>Regulador según el detalle de la publicación</li></ul>",
+    "especificaciones": {
+      "Marca": "Genérico",
+      "Código ML": "MLA2053401155"
+    },
+    "meta": {
+      "ml_id": "MLA2053401155"
+    }
+  },
+  {
+    "id": "driver-fuente-corriente-constante-700ma-47-57v-40w-ip67",
+    "sku": "EE-FUENTE-SMPS57V",
+    "titulo": "Driver Fuente Corriente Constante   700ma 47-57v 40w Ip67",
+    "categoria": "Componentes Electrónicos",
+    "subcategoria": "Fuentes de Alimentación",
+    "precio": 12488000,
+    "stock": 10,
+    "destacado": false,
+    "imagenes": [
+      "assets/imgs/mla2042201518_1.jpg",
+      "assets/imgs/mla2042201518_2.jpg",
+      "assets/imgs/mla2042201518_3.jpg"
+    ],
+    "descripcion_corta": "Driver Fuente Corriente Constante   700ma 47-57v 40w Ip67. Ideal para alimentar tiras LED, cámaras, cargadores y equipos que necesiten tensión regulada. Envío a",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>Driver Fuente Corriente Constante   700ma 47-57v 40w Ip67, pensado para alimentar tiras LED, cámaras, cargadores y equipos que necesiten tensión regulada. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLA2042201518</li><li>Código ML: MLA2042201518</li><li>Ancho (mm): 4.9 cm</li><li>Alto (mm): 3.2 cm</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Alimentar tiras led, cámaras, cargadores y equipos que necesiten tensión regulada</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>Driver según el detalle de la publicación</li></ul>",
+    "especificaciones": {
+      "Marca": "Genérico",
+      "Código ML": "MLA2042201518"
+    },
+    "meta": {
+      "ml_id": "MLA2042201518"
+    }
   }
 ]
