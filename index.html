@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ElectroExpertise | Componentes Electrónicos, Iluminación LED y Audio</title>
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <div class="brand">⚡ Electro<span>Expertise</span></div>
+      <div class="search-box">
+        <input id="q" type="search" placeholder="Buscar LED, regulador LM7812, pilas, switches, SKU..." />
+      </div>
+      <button class="cart-btn" onclick="toggleCart(true)">🛒 Carrito <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-box">
+      <h1>Componentes Electrónicos, Iluminación LED y Audio</h1>
+      <p>Stock real listo para despacho · Barrio Norte, CABA · Atención técnica especializada.</p>
+      <div class="badges">
+        <span class="badge">💳 Pagá con Mercado Pago</span>
+        <span class="badge">🏦 10% OFF Transferencia</span>
+        <span class="badge">📦 Envíos a todo el país</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="filters">
+    <div class="cats" id="cat-list"></div>
+    <select class="sort" id="sort" onchange="render()">
+      <option value="default">Ordenar: Destacados</option>
+      <option value="asc">Menor precio</option>
+      <option value="desc">Mayor precio</option>
+    </select>
+  </div>
+
+  <main class="grid" id="grid"></main>
+
+  <div class="modal-bg" id="modal-bg" onclick="if(event.target===this)closeModal()">
+    <div class="modal" id="modal-content"></div>
+  </div>
+
+  <aside class="drawer" id="drawer">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <h3>Tu Carrito</h3>
+      <button class="close-x" style="position:static" onclick="toggleCart(false)">✕</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="pay-box">
+      <div style="display:flex;justify-content:space-between;font-weight:700"><span>Total Mercado Pago:</span><span id="cart-total">$0</span></div>
+      <div style="display:flex;justify-content:space-between;font-size:.85rem;color:var(--ok)"><span>Transferencia (10% OFF):</span><span id="cart-transf">$0</span></div>
+      <button class="btn-mp" id="btn-mp" onclick="payMercadoPago()">💳 Pagar con Mercado Pago</button>
+      <button class="btn-wa" onclick="payWhatsApp()">💬 Pedir por WhatsApp / Transferencia</button>
+    </div>
+  </aside>
+
+  <footer>ElectroExpertise · Barrio Norte, Buenos Aires, Argentina · Pagos procesados de forma segura con Mercado Pago.</footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
