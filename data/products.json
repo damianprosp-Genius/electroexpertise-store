@@ -1115,5 +1115,305 @@
       "assets/imgs/mla2042201518_3.jpg"
     ],
     "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD-50",
+    "handle": "50-unidades-led-smd-side-view-90-1206-30mcd-130-verde",
+    "nombre": "50 Unidades Led Smd Side View 90º (1206) 30mcd 130º Verde",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 28090,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>50 Unidades Led Smd Side View 90º (1206) 30mcd 130º Verde, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU121478792</li><li>Código ML: MLAU121478792</li><li>Ancho (mm): 1 mm</li><li>Alto (mm): 1.5 mm</li><li>Marca: Elumiled</li><li>Modelo: LS110KG</li><li>Tipo de chip LED: SMD</li><li>Voltaje: 3.2V</li><li>Color de la luz: Verde</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>50 según el detalle de la publicación</li></ul>",
+    "tags": "led,50-unidades-led-smd-side-view-90-1206-30",
+    "imagenes": [
+      "assets/imgs/mlau121478792_1.jpg",
+      "assets/imgs/mlau121478792_2.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD-50-2",
+    "handle": "50-led-smd-side-view-90-1206-220mcd-130-blanco",
+    "nombre": "50 Led Smd Side View 90º (1206) 220mcd 130º Blanco",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 45650,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>50 Led Smd Side View 90º (1206) 220mcd 130º Blanco, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU120473249</li><li>Código ML: MLAU120473249</li><li>Ancho (mm): 1 mm</li><li>Alto (mm): 1.5 mm</li><li>Marca: Elumiled</li><li>Modelo: LS110WD</li><li>Tipo de chip LED: SMD</li><li>Voltaje: 3.2V</li><li>Color de la luz: Blanco</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>50 según el detalle de la publicación</li></ul>",
+    "tags": "led,50-led-smd-side-view-90-1206-220mcd-130-",
+    "imagenes": [
+      "assets/imgs/mlau120473249_1.jpg",
+      "assets/imgs/mlau120473249_2.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD-6",
+    "handle": "6-led-3w-naranja-ambar-estrella-pre-disipadora",
+    "nombre": "6 Led 3w Naranja (ambar) Estrella Pre-disipadora",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 79230,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>6 Led 3w Naranja (ambar) Estrella Pre-disipadora, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU133165637</li><li>Código ML: MLAU133165637</li><li>Ancho (mm): 2 cm</li><li>Alto (mm): 6.5 mm</li><li>Marca: Elumiled</li><li>Modelo: LS-P2N-A2</li><li>Tipo de chip LED: SMD</li><li>Voltaje: 2.4V</li><li>Color de la luz: Ambar (Naranja)</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>6 según el detalle de la publicación</li></ul>",
+    "tags": "led,6-led-3w-naranja-ambar-estrella-pre-disi",
+    "imagenes": [
+      "assets/imgs/mlau133165637_1.jpg",
+      "assets/imgs/mlau133165637_2.jpg",
+      "assets/imgs/mlau133165637_3.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD-5",
+    "handle": "5-led-5w-full-spectrum-con-pre-disipador",
+    "nombre": "5 Led 5w Full Spectrum Con Pre-disipador",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 45540,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>5 Led 5w Full Spectrum Con Pre-disipador, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU134924252</li><li>Código ML: MLAU134924252</li><li>Ancho (mm): 2 cm</li><li>Alto (mm): 6.5 mm</li><li>Marca: Elumiled</li><li>Modelo: 5W-FS</li><li>Tipo de chip LED: Led 5w Full Spectrum Con Pre-Disipador ROSADO</li><li>Voltaje: 3.2V</li><li>Color de la luz: Rosado Full Spectrum Cultivo</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>5 según el detalle de la publicación</li></ul>",
+    "tags": "led,5-led-5w-full-spectrum-con-pre-disipador",
+    "imagenes": [
+      "assets/imgs/mlau134924252_1.jpg",
+      "assets/imgs/mlau134924252_2.jpg",
+      "assets/imgs/mlau134924252_3.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD-2",
+    "handle": "2-led-10w-full-spectrum-cultivo-indoor-pre-disipador",
+    "nombre": "2 Led 10w Full Spectrum Cultivo Indoor Pre-disipador",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 32530,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>2 Led 10w Full Spectrum Cultivo Indoor Pre-disipador, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU407592452</li><li>Código ML: MLAU407592452</li><li>Ancho (mm): 2 cm</li><li>Alto (mm): 3.3 mm</li><li>Marca: Elumiled</li><li>Modelo: 10W-FS</li><li>Tipo de chip LED: Led 10w Full Spectrum</li><li>Voltaje: 12V</li><li>Color de la luz: Full Spectrum (Rosado)</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>2 según el detalle de la publicación</li></ul>",
+    "tags": "led,2-led-10w-full-spectrum-cultivo-indoor-p",
+    "imagenes": [
+      "assets/imgs/mlau407592452_1.jpg",
+      "assets/imgs/mlau407592452_2.jpg",
+      "assets/imgs/mlau407592452_3.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD-4",
+    "handle": "4-led-10w-full-spectrum-cultivo-indoor-pre-disipador",
+    "nombre": "4 Led 10w Full Spectrum Cultivo Indoor Pre-disipador",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 80390,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>4 Led 10w Full Spectrum Cultivo Indoor Pre-disipador, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU407592476</li><li>Código ML: MLAU407592476</li><li>Ancho (mm): 2 cm</li><li>Alto (mm): 3.3 mm</li><li>Marca: Elumiled</li><li>Modelo: 10W-FS</li><li>Tipo de chip LED: Led 10w Full Spectrum</li><li>Voltaje: 12V</li><li>Color de la luz: Full Spectrum (Rosado)</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>4 según el detalle de la publicación</li></ul>",
+    "tags": "led,4-led-10w-full-spectrum-cultivo-indoor-p",
+    "imagenes": [
+      "assets/imgs/mlau407592476_1.jpg",
+      "assets/imgs/mlau407592476_3.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD",
+    "handle": "led-10w-full-spectrum-12-volts-led-high-power-potencia",
+    "nombre": "Led 10w Full Spectrum 12 Volts Led High Power Potencia",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 18760,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>Led 10w Full Spectrum 12 Volts Led High Power Potencia, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU130641302</li><li>Código ML: MLAU130641302</li><li>Ancho (mm): 2 cm</li><li>Alto (mm): 3.3 mm</li><li>Marca: Elumiled</li><li>Modelo: 10W-FS</li><li>Tipo de chip LED: Led 10w Full Spectrum</li><li>Voltaje: 12V</li><li>Color de la luz: Full Spectrum (Rosado)</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>Led según el detalle de la publicación</li></ul>",
+    "tags": "led,led-10w-full-spectrum-12-volts-led-high-",
+    "imagenes": [
+      "assets/imgs/mlau130641302_1.jpg",
+      "assets/imgs/mlau130641302_3.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-0805BF-100",
+    "handle": "100-leds-smd-0805-800mcd-blanco-frio-10000k-3v-2mm-x-1-25mm",
+    "nombre": "100 Leds Smd 0805 800mcd Blanco Frio 10000k 3v 2mm X 1.25mm",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 14630,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>100 Leds Smd 0805 800mcd Blanco Frio 10000k 3v 2mm X 1.25mm, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU3399144301</li><li>Código ML: MLAU3399144301</li><li>Ancho (mm): 1.25 mm</li><li>Alto (mm): 0.9 mm</li><li>Marca: Elumiled</li><li>Modelo: L0805W-UWC</li><li>Tipo de chip LED: SMD</li><li>Voltaje: 3V</li><li>Color de la luz: Blanco frío</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>100 según el detalle de la publicación</li></ul>",
+    "tags": "led,100-leds-smd-0805-800mcd-blanco-frio-100",
+    "imagenes": [
+      "assets/imgs/mlau3399144301_1.jpg",
+      "assets/imgs/mlau3399144301_2.jpg",
+      "assets/imgs/mlau3399144301_3.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-0805BF-50",
+    "handle": "50-leds-smd-0805-800mcd-blanco-frio-10000k-3v-2mm-x-1-25mm",
+    "nombre": "50 Leds Smd 0805 800mcd Blanco Frio 10000k 3v 2mm X 1.25mm",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 10040,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>50 Leds Smd 0805 800mcd Blanco Frio 10000k 3v 2mm X 1.25mm, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU3399144281</li><li>Código ML: MLAU3399144281</li><li>Ancho (mm): 1.25 mm</li><li>Alto (mm): 0.9 mm</li><li>Marca: Elumiled</li><li>Modelo: L0805W-UWC</li><li>Tipo de chip LED: SMD</li><li>Voltaje: 3V</li><li>Color de la luz: Blanco frío</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>50 según el detalle de la publicación</li></ul>",
+    "tags": "led,50-leds-smd-0805-800mcd-blanco-frio-1000",
+    "imagenes": [
+      "assets/imgs/mlau3399144281_1.jpg",
+      "assets/imgs/mlau3399144281_2.jpg",
+      "assets/imgs/mlau3399144281_3.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-0805AZ-50",
+    "handle": "50-leds-smd-0805-200mcd-azul-465nm-3v-2mm-x-1-25mm",
+    "nombre": "50 Leds Smd (0805) 200mcd Azul 465nm 3v 2mm X 1.25mm",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 10040,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>50 Leds Smd (0805) 200mcd Azul 465nm 3v 2mm X 1.25mm, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU3399053667</li><li>Código ML: MLAU3399053667</li><li>Ancho (mm): 1.25 mm</li><li>Alto (mm): 0.9 mm</li><li>Marca: Elumiled</li><li>Modelo: L0805B-UBC</li><li>Tipo de chip LED: SMD</li><li>Voltaje: 3V</li><li>Color de la luz: Azul</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>50 según el detalle de la publicación</li></ul>",
+    "tags": "led,50-leds-smd-0805-200mcd-azul-465nm-3v-2m",
+    "imagenes": [
+      "assets/imgs/mlau3399053667_1.jpg",
+      "assets/imgs/mlau3399053667_2.jpg",
+      "assets/imgs/mlau3399053667_3.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-0805AZ-100",
+    "handle": "100-leds-smd-0805-200mcd-azul-465nm-3v-2mm-x-1-25mm",
+    "nombre": "100 Leds Smd (0805) 200mcd Azul 465nm 3v 2mm X 1.25mm",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 14630,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>100 Leds Smd (0805) 200mcd Azul 465nm 3v 2mm X 1.25mm, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU3405666884</li><li>Código ML: MLAU3405666884</li><li>Ancho (mm): 1.25 mm</li><li>Alto (mm): 0.9 mm</li><li>Marca: Elumiled</li><li>Modelo: L0805B-UBC</li><li>Tipo de chip LED: SMD</li><li>Voltaje: 3V</li><li>Color de la luz: Azul</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>100 según el detalle de la publicación</li></ul>",
+    "tags": "led,100-leds-smd-0805-200mcd-azul-465nm-3v-2",
+    "imagenes": [
+      "assets/imgs/mlau3405666884_1.jpg",
+      "assets/imgs/mlau3405666884_2.jpg",
+      "assets/imgs/mlau3405666884_3.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD-100",
+    "handle": "100-leds-smd-0603-800mcd-120-verde-1-6x0-85mm",
+    "nombre": "100 Leds Smd (0603) 800mcd 120° Verde 1.6x0.85mm",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 14630,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>100 Leds Smd (0603) 800mcd 120° Verde 1.6x0.85mm, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU3948250894</li><li>Código ML: MLAU3948250894</li><li>Ancho (mm): 0.8 mm</li><li>Alto (mm): 0.6 mm</li><li>Marca: Elumiled</li><li>Modelo: L0603G-PGC</li><li>Tipo de chip LED: SMD 0603</li><li>Voltaje: 2.8 V</li><li>Color de la luz: Verde</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>100 según el detalle de la publicación</li></ul>",
+    "tags": "led,100-leds-smd-0603-800mcd-120-verde-1-6x0",
+    "imagenes": [
+      "assets/imgs/mlau3948250894_1.jpg",
+      "assets/imgs/mlau3948250894_2.jpg",
+      "assets/imgs/mlau3948250894_3.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD-200",
+    "handle": "200-leds-smd-1206-850mcd-verde-525nm-3v-3-2x1-6mm",
+    "nombre": "200 Leds Smd (1206) 850mcd Verde 525nm 3v 3.2x1.6mm",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 34830,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>200 Leds Smd (1206) 850mcd Verde 525nm 3v 3.2x1.6mm, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU3406011786</li><li>Código ML: MLAU3406011786</li><li>Ancho (mm): 1.6 mm</li><li>Alto (mm): 1.1 mm</li><li>Marca: Elumiled</li><li>Modelo: L1206G-PGC</li><li>Tipo de chip LED: SMD</li><li>Voltaje: 3V</li><li>Color de la luz: Verde</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>200 según el detalle de la publicación</li></ul>",
+    "tags": "led,200-leds-smd-1206-850mcd-verde-525nm-3v-",
+    "imagenes": [
+      "assets/imgs/mlau3406011786_1.jpg",
+      "assets/imgs/mlau3406011786_2.jpg",
+      "assets/imgs/mlau3406011786_3.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD-10",
+    "handle": "10-led-smd-1206-12-5mcd-130-verde-3-1mm-x-1-6mm",
+    "nombre": "10 Led Smd 1206 12.5mcd 130º Verde 3.1mm X 1.6mm",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 7530,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>10 Led Smd 1206 12.5mcd 130º Verde 3.1mm X 1.6mm, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU121384534</li><li>Código ML: MLAU121384534</li><li>Ancho (mm): 1.6 mm</li><li>Alto (mm): 1.1 mm</li><li>Marca: Elumiled</li><li>Modelo: L150G-GC</li><li>Tipo de chip LED: SMD</li><li>Voltaje: 2.6V</li><li>Color de la luz: Verde</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>10 según el detalle de la publicación</li></ul>",
+    "tags": "led,10-led-smd-1206-12-5mcd-130-verde-3-1mm-",
+    "imagenes": [
+      "assets/imgs/mlau121384534_1.jpg",
+      "assets/imgs/mlau121384534_2.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD-1000",
+    "handle": "1000-leds-smd-0603-800mcd-120-verde-1-6x0-85mm",
+    "nombre": "1000 Leds Smd (0603) 800mcd 120° Verde 1.6x0.85mm",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 105090,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>1000 Leds Smd (0603) 800mcd 120° Verde 1.6x0.85mm, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU3948254282</li><li>Código ML: MLAU3948254282</li><li>Ancho (mm): 0.8 mm</li><li>Alto (mm): 0.6 mm</li><li>Marca: Elumiled</li><li>Modelo: L0603G-PGC</li><li>Tipo de chip LED: SMD 0603</li><li>Voltaje: 2.8 V</li><li>Color de la luz: Verde</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>1000 según el detalle de la publicación</li></ul>",
+    "tags": "led,1000-leds-smd-0603-800mcd-120-verde-1-6x",
+    "imagenes": [
+      "assets/imgs/mlau3948254282_1.jpg",
+      "assets/imgs/mlau3948254282_2.jpg",
+      "assets/imgs/mlau3948254282_3.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD-2",
+    "handle": "led-smd-1206-650mcd-120-verde-pack-x100",
+    "nombre": "Led Smd (1206) 650mcd 120º Verde Pack X100",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 73270,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>Led Smd (1206) 650mcd 120º Verde Pack X100, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU131045690</li><li>Código ML: MLAU131045690</li><li>Ancho (mm): 1.6 mm</li><li>Alto (mm): 0.7 mm</li><li>Marca: Elumiled</li><li>Modelo: L150G-UGC</li><li>Tipo de chip LED: SMD</li><li>Voltaje: 3.2V</li><li>Color de la luz: Verde</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>Led según el detalle de la publicación</li></ul>",
+    "tags": "led,led-smd-1206-650mcd-120-verde-pack-x100",
+    "imagenes": [
+      "assets/imgs/mlau131045690_1.jpg",
+      "assets/imgs/mlau131045690_2.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD-500",
+    "handle": "500-leds-smd-0603-800mcd-120-verde-1-6x0-85mm",
+    "nombre": "500 Leds Smd (0603) 800mcd 120° Verde 1.6x0.85mm",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 52070,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>500 Leds Smd (0603) 800mcd 120° Verde 1.6x0.85mm, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU3936452443</li><li>Código ML: MLAU3936452443</li><li>Ancho (mm): 0.8 mm</li><li>Alto (mm): 0.6 mm</li><li>Marca: Elumiled</li><li>Modelo: L0603G-PGC</li><li>Tipo de chip LED: SMD 0603</li><li>Voltaje: 2.8 V</li><li>Color de la luz: Verde</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>500 según el detalle de la publicación</li></ul>",
+    "tags": "led,500-leds-smd-0603-800mcd-120-verde-1-6x0",
+    "imagenes": [
+      "assets/imgs/mlau3936452443_1.jpg",
+      "assets/imgs/mlau3936452443_2.jpg",
+      "assets/imgs/mlau3936452443_3.jpg"
+    ],
+    "mp_link": ""
+  },
+  {
+    "sku": "EE-LED-SMD-200-2",
+    "handle": "200-leds-smd-0603-800mcd-120-verde-1-6x0-85mm",
+    "nombre": "200 Leds Smd (0603) 800mcd 120° Verde 1.6x0.85mm",
+    "categorias": "Componentes Electrónicos > Chips LED SMD",
+    "precio": 23350,
+    "stock": 10,
+    "marca": "Genérico",
+    "descripcion_html": "<h3>Resumen técnico</h3><p>200 Leds Smd (0603) 800mcd 120° Verde 1.6x0.85mm, pensado para armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias. Componente de buena relación precio-calidad, ideal para el taller o el proyecto en marcha.</p><h3>Especificaciones</h3><ul><li>SKU: MLAU3936451895</li><li>Código ML: MLAU3936451895</li><li>Ancho (mm): 0.8 mm</li><li>Alto (mm): 0.6 mm</li><li>Marca: Elumiled</li><li>Modelo: L0603G-PGC</li><li>Tipo de chip LED: SMD 0603</li><li>Voltaje: 2.8 V</li><li>Color de la luz: Verde</li></ul><h3>Aplicaciones recomendadas</h3><ul><li>Armar barras y módulos de iluminación, retroiluminación de cartelería y reemplazo en luminarias</li><li>Reparaciones y desarrollo de prototipos</li></ul><h3>Qué incluye</h3><ul><li>200 según el detalle de la publicación</li></ul>",
+    "tags": "led,200-leds-smd-0603-800mcd-120-verde-1-6x0",
+    "imagenes": [
+      "assets/imgs/mlau3936451895_1.jpg",
+      "assets/imgs/mlau3936451895_2.jpg",
+      "assets/imgs/mlau3936451895_3.jpg"
+    ],
+    "mp_link": ""
   }
 ]
